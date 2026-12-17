@@ -1,0 +1,98 @@
+.research-section {
+  padding: 110px 9%;
+  background: #070b14;
+}
+
+.research-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.research-heading > span {
+  color: #00e5ff;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.research-heading h2 {
+  font-size: 42px;
+  margin: 20px 0;
+}
+
+.research-heading h2 span {
+  background: linear-gradient(90deg, #00e5ff, #8b5cf6);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.research-heading p {
+  color: #929bad;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.research-card {
+  padding: 30px;
+  background: rgba(18, 29, 48, 0.7);
+  border: 1px solid rgba(0, 229, 255, 0.15);
+  border-radius: 12px;
+  transition: 0.4s;
+}
+
+.research-card:hover {
+  transform: translateY(-8px);
+  border-color: #00e5ff;
+  box-shadow: 0 10px 35px rgba(0, 229, 255, 0.12);
+}
+
+.research-number {
+  display: block;
+  color: #33445d;
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.research-type {
+  color: #00e5ff;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.research-card h3 {
+  font-size: 19px;
+  margin: 15px 0;
+}
+
+.research-card p {
+  color: #929bad;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .research-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .research-section {
+    padding: 80px 6%;
+  }
+
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .research-heading h2 {
+    font-size: 32px;
+  }
+}

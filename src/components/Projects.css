@@ -1,0 +1,148 @@
+.projects-section {
+  padding: 110px 9%;
+  background: #0a101d;
+}
+
+.projects-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.projects-heading > span {
+  color: #00e5ff;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.projects-heading h2 {
+  font-size: 42px;
+  margin: 20px 0;
+}
+
+.projects-heading h2 span {
+  background: linear-gradient(90deg, #00e5ff, #8b5cf6);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.projects-heading p {
+  color: #929bad;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.project-card {
+  padding: 30px;
+  background: rgba(18, 29, 48, 0.7);
+  border: 1px solid rgba(0, 229, 255, 0.15);
+  border-radius: 12px;
+  transition: 0.4s;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: #00e5ff;
+  box-shadow: 0 10px 35px rgba(0, 229, 255, 0.12);
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.project-number {
+  font-size: 28px;
+  font-weight: 800;
+  color: #33445d;
+}
+
+.project-icon {
+  color: #00e5ff;
+  width: 30px;
+  height: 30px;
+}
+
+.project-category {
+  color: #00e5ff;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.project-card h3 {
+  font-size: 19px;
+  margin: 15px 0;
+}
+
+.project-description {
+  color: #929bad;
+  font-size: 13px;
+  line-height: 1.8;
+  min-height: 115px;
+}
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.project-technologies span {
+  padding: 7px 10px;
+  font-size: 10px;
+  color: #aab5c8;
+  background: rgba(0, 229, 255, 0.06);
+  border: 1px solid rgba(0, 229, 255, 0.12);
+  border-radius: 4px;
+}
+
+.project-links {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.project-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #00e5ff;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.project-links a:hover {
+  color: white;
+}
+
+@media (max-width: 1000px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .projects-section {
+    padding: 80px 6%;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-heading h2 {
+    font-size: 32px;
+  }
+}
