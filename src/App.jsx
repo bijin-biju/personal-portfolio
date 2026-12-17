@@ -1,7 +1,7 @@
 import Projects from "./components/Projects";
 import Skills from "./components/Skills";
 import About from "./components/About";
-import Research from "./components/research";
+import Research from "./components/Research.jsx";
 import Contact from "./components/Contact";
 import Journey from "./components/Journey";
 import React, { useState } from "react";
